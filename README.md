@@ -2,7 +2,7 @@
 
 I build software around **Minecraft Bedrock Edition**: the client players launch,
 the server it connects to, and the network that runs on top of it.
-I like low-level work, performance and shipping things real players use every day.
+I am looking for performance and shipping things real players use every day.
 
 ## 🚀 What I'm working on
 
